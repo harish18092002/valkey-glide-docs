@@ -8,12 +8,12 @@ import { TabItem, Tabs } from '@astrojs/starlight/components';
 The **address resolver** is a callback that intercepts host/port resolution when a GLIDE client connects to Valkey. It's useful for DNS overrides, service mesh scenarios, or testing with fake addresses.
 
 :::note
-This feature is currently only available in the PHP client.
+This feature is currently available in the PHP and C# clients.
 :::
 
 ## Basic Usage
 
-Pass a callable to the `address_resolver` parameter. The callable receives the original host and port, and returns an associative array with the resolved address.
+Pass a callable to the address resolver parameter. The callable receives the original host and port, and returns the resolved address.
 
 <Tabs syncKey="progLangInExamples">
   <TabItem label="PHP">
@@ -33,6 +33,25 @@ Pass a callable to the `address_resolver` parameter. The callable receives the o
 
     // Client is now connected to 127.0.0.1:6379
     $client->set('key', 'value');
+    ```
+  </TabItem>
+
+  <TabItem label="C#">
+    ```csharp
+    using Valkey.Glide;
+
+    var realHost = "127.0.0.1";
+    ushort realPort = 6379;
+
+    var config = new StandaloneClientConfigurationBuilder()
+        .WithAddress("fake.nonexistent.host", 9999)
+        .WithAddressResolver((host, port) => (realHost, realPort))
+        .Build();
+
+    await using var client = await GlideClient.CreateClient(config);
+
+    // Client is now connected to 127.0.0.1:6379
+    await client.Set("key", "value");
     ```
   </TabItem>
 </Tabs>
@@ -56,6 +75,22 @@ If the resolver throws an exception or returns invalid data, the client falls ba
     // Still connects to localhost:6379
     ```
   </TabItem>
+
+  <TabItem label="C#">
+    ```csharp
+    using Valkey.Glide;
+
+    // This resolver throws — the client will use the original address
+    var config = new StandaloneClientConfigurationBuilder()
+        .WithAddress("localhost", 6379)
+        .WithAddressResolver((host, port) => throw new InvalidOperationException("Resolution failed!"))
+        .Build();
+
+    await using var client = await GlideClient.CreateClient(config);
+
+    // Still connects to localhost:6379
+    ```
+  </TabItem>
 </Tabs>
 
 ## Cluster Client
@@ -73,9 +108,23 @@ The cluster client supports the same resolver signature.
     );
     ```
   </TabItem>
+
+  <TabItem label="C#">
+    ```csharp
+    using Valkey.Glide;
+
+    var config = new ClusterClientConfigurationBuilder()
+        .WithAddress("internal-dns.service", 7000)
+        .WithAddressResolver((host, port) => (GetActualHost(host), port))
+        .Build();
+
+    await using var client = await GlideClusterClient.CreateClient(config);
+    ```
+  </TabItem>
 </Tabs>
 
 ## Notes
 
 - Each client instance maintains its own resolver — multiple clients can use different resolvers without interfering with each other.
-- Resolver state is cleared on PHP module shutdown (MSHUTDOWN) and request shutdown (RSHUTDOWN).
+- **PHP**: Resolver state is cleared on PHP module shutdown (MSHUTDOWN) and request shutdown (RSHUTDOWN).
+- **C#**: The resolver delegate must be thread-safe. The maximum resolved hostname length is 1024 bytes — if exceeded, the client falls back to the original address. The delegate's GC pin is handled internally by the client.
