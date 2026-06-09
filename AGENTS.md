@@ -57,8 +57,7 @@ When writing or editing content, place it in the correct category:
   - `reference/` — access control, scripting, client comparisons, connection options, known issues (reference)
 - `public/` — static assets (favicons, CNAME)
 - `src/assets/` — logos and images
-- `src/components/` — custom Astro components
-- `src/data/` — JSON data files
+- `src/components/` — custom Astro component- `src/data/` — JSON data files
 - `src/styles/` — custom CSS
 - `doc-gen/` — scripts to generate API docs from the main valkey-glide repo
 - `plugins/` — custom Astro/Starlight plugins
