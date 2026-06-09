@@ -1,0 +1,3357 @@
+[
+  {
+    "group": "String Commands",
+    "commands": [
+      {
+        "command": "APPEND",
+        "valkey-io": "/commands/append",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "DECR",
+        "valkey-io": "/commands/decr",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "DECRBY",
+        "valkey-io": "/commands/decrby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "GET",
+        "valkey-io": "/commands/get",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "GETDEL",
+        "valkey-io": "/commands/getdel",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "GETEX",
+        "valkey-io": "/commands/getex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "GETRANGE",
+        "valkey-io": "/commands/getrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "INCR",
+        "valkey-io": "/commands/incr",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "INCRBY",
+        "valkey-io": "/commands/incrby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "INCRBYFLOAT",
+        "valkey-io": "/commands/incrbyfloat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LCS",
+        "valkey-io": "/commands/lcs",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "MGET",
+        "valkey-io": "/commands/mget",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "MSET",
+        "valkey-io": "/commands/mset",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "MSETNX",
+        "valkey-io": "/commands/msetnx",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SET",
+        "valkey-io": "/commands/set",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SETRANGE",
+        "valkey-io": "/commands/setrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "STRLEN",
+        "valkey-io": "/commands/strlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Hash Commands",
+    "commands": [
+      {
+        "command": "HDEL",
+        "valkey-io": "/commands/hdel",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HEXISTS",
+        "valkey-io": "/commands/hexists",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HGET",
+        "valkey-io": "/commands/hget",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HGETALL",
+        "valkey-io": "/commands/hgetall",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HINCRBY",
+        "valkey-io": "/commands/hincrby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HINCRBYFLOAT",
+        "valkey-io": "/commands/hincrbyfloat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HKEYS",
+        "valkey-io": "/commands/hkeys",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HLEN",
+        "valkey-io": "/commands/hlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HMGET",
+        "valkey-io": "/commands/hmget",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HRANDFIELD",
+        "valkey-io": "/commands/hrandfield",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HSCAN",
+        "valkey-io": "/commands/hscan",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "HSET",
+        "valkey-io": "/commands/hset",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HSETNX",
+        "valkey-io": "/commands/hsetnx",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HSTRLEN",
+        "valkey-io": "/commands/hstrlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HVALS",
+        "valkey-io": "/commands/hvals",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HSETEX",
+        "valkey-io": "/commands/hsetex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HGETEX",
+        "valkey-io": "/commands/hgetex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HGETDEL",
+        "valkey-io": "/commands/hgetdel",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "HEXPIRE",
+        "valkey-io": "/commands/hexpire",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HEXPIREAT",
+        "valkey-io": "/commands/hexpireat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HEXPIRETIME",
+        "valkey-io": "/commands/hexpiretime",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HPEXPIRE",
+        "valkey-io": "/commands/hpexpire",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HPEXPIREAT",
+        "valkey-io": "/commands/hpexpireat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HPEXPIRETIME",
+        "valkey-io": "/commands/hpexpiretime",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HPERSIST",
+        "valkey-io": "/commands/hpersist",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HTTL",
+        "valkey-io": "/commands/httl",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "HPTTL",
+        "valkey-io": "/commands/hpttl",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "List Commands",
+    "commands": [
+      {
+        "command": "BLMOVE",
+        "valkey-io": "/commands/blmove",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "BLMPOP",
+        "valkey-io": "/commands/blmpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "BLPOP",
+        "valkey-io": "/commands/blpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "BRPOP",
+        "valkey-io": "/commands/brpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LINDEX",
+        "valkey-io": "/commands/lindex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LINSERT",
+        "valkey-io": "/commands/linsert",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LLEN",
+        "valkey-io": "/commands/llen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LMOVE",
+        "valkey-io": "/commands/lmove",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LMPOP",
+        "valkey-io": "/commands/lmpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LPOS",
+        "valkey-io": "/commands/lpos",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LPOP",
+        "valkey-io": "/commands/lpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LPUSH",
+        "valkey-io": "/commands/lpush",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LPUSHX",
+        "valkey-io": "/commands/lpushx",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LRANGE",
+        "valkey-io": "/commands/lrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LREM",
+        "valkey-io": "/commands/lrem",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LSET",
+        "valkey-io": "/commands/lset",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LTRIM",
+        "valkey-io": "/commands/ltrim",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "RPOP",
+        "valkey-io": "/commands/rpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "RPUSH",
+        "valkey-io": "/commands/rpush",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "RPUSHX",
+        "valkey-io": "/commands/rpushx",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Set Commands",
+    "commands": [
+      {
+        "command": "SADD",
+        "valkey-io": "/commands/sadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SCARD",
+        "valkey-io": "/commands/scard",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SDIFF",
+        "valkey-io": "/commands/sdiff",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SDIFFSTORE",
+        "valkey-io": "/commands/sdiffstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SINTER",
+        "valkey-io": "/commands/sinter",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SINTERCARD",
+        "valkey-io": "/commands/sintercard",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SINTERSTORE",
+        "valkey-io": "/commands/sinterstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SISMEMBER",
+        "valkey-io": "/commands/sismember",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SMEMBERS",
+        "valkey-io": "/commands/smembers",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SMISMEMBER",
+        "valkey-io": "/commands/smismember",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SMOVE",
+        "valkey-io": "/commands/smove",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SPOP",
+        "valkey-io": "/commands/spop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SRANDMEMBER",
+        "valkey-io": "/commands/srandmember",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SREM",
+        "valkey-io": "/commands/srem",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SSCAN",
+        "valkey-io": "/commands/sscan",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SUNION",
+        "valkey-io": "/commands/sunion",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SUNIONSTORE",
+        "valkey-io": "/commands/sunionstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Sorted Set Commands",
+    "commands": [
+      {
+        "command": "BZMPOP",
+        "valkey-io": "/commands/bzmpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "BZPOPMAX",
+        "valkey-io": "/commands/bzpopmax",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "BZPOPMIN",
+        "valkey-io": "/commands/bzpopmin",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZADD",
+        "valkey-io": "/commands/zadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZCARD",
+        "valkey-io": "/commands/zcard",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZCOUNT",
+        "valkey-io": "/commands/zcount",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZDIFF",
+        "valkey-io": "/commands/zdiff",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZDIFFSTORE",
+        "valkey-io": "/commands/zdiffstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZINCRBY",
+        "valkey-io": "/commands/zincrby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZINTER",
+        "valkey-io": "/commands/zinter",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZINTERCARD",
+        "valkey-io": "/commands/zintercard",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZINTERSTORE",
+        "valkey-io": "/commands/zinterstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZLEXCOUNT",
+        "valkey-io": "/commands/zlexcount",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZMPOP",
+        "valkey-io": "/commands/zmpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZMSCORE",
+        "valkey-io": "/commands/zmscore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZPOPMAX",
+        "valkey-io": "/commands/zpopmax",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZPOPMIN",
+        "valkey-io": "/commands/zpopmin",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZRANDMEMBER",
+        "valkey-io": "/commands/zrandmember",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZRANGE",
+        "valkey-io": "/commands/zrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZRANGESTORE",
+        "valkey-io": "/commands/zrangestore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZRANK",
+        "valkey-io": "/commands/zrank",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZREM",
+        "valkey-io": "/commands/zrem",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZREMRANGEBYLEX",
+        "valkey-io": "/commands/zremrangebylex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZREMRANGEBYRANK",
+        "valkey-io": "/commands/zremrangebyrank",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZREMRANGEBYSCORE",
+        "valkey-io": "/commands/zremrangebyscore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZREVRANK",
+        "valkey-io": "/commands/zrevrank",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZSCAN",
+        "valkey-io": "/commands/zscan",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZSCORE",
+        "valkey-io": "/commands/zscore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZUNION",
+        "valkey-io": "/commands/zunion",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "ZUNIONSTORE",
+        "valkey-io": "/commands/zunionstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "HyperLogLog Commands",
+    "commands": [
+      {
+        "command": "PFADD",
+        "valkey-io": "/commands/pfadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PFCOUNT",
+        "valkey-io": "/commands/pfcount",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PFMERGE",
+        "valkey-io": "/commands/pfmerge",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Stream Commands",
+    "commands": [
+      {
+        "command": "XADD",
+        "valkey-io": "/commands/xadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XACK",
+        "valkey-io": "/commands/xack",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XAUTOCLAIM",
+        "valkey-io": "/commands/xautoclaim",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XCLAIM",
+        "valkey-io": "/commands/xclaim",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XDEL",
+        "valkey-io": "/commands/xdel",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XGROUP CREATE",
+        "valkey-io": "/commands/xgroup-create",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XGROUP CREATECONSUMER",
+        "valkey-io": "/commands/xgroup-createconsumer",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XGROUP DELCONSUMER",
+        "valkey-io": "/commands/xgroup-delconsumer",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XGROUP DESTROY",
+        "valkey-io": "/commands/xgroup-destroy",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XGROUP SETID",
+        "valkey-io": "/commands/xgroup-setid",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XINFO CONSUMERS",
+        "valkey-io": "/commands/xinfo-consumers",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XINFO GROUPS",
+        "valkey-io": "/commands/xinfo-groups",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XINFO STREAM",
+        "valkey-io": "/commands/xinfo-stream",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XLEN",
+        "valkey-io": "/commands/xlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XPENDING",
+        "valkey-io": "/commands/xpending",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XRANGE",
+        "valkey-io": "/commands/xrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XREAD",
+        "valkey-io": "/commands/xread",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XREADGROUP",
+        "valkey-io": "/commands/xreadgroup",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XREVRANGE",
+        "valkey-io": "/commands/xrevrange",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XTRIM",
+        "valkey-io": "/commands/xtrim",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "XSETID",
+        "valkey-io": "/commands/xsetid",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  },
+  {
+    "group": "Pub/Sub Commands",
+    "commands": [
+      {
+        "command": "PUBLISH",
+        "valkey-io": "/commands/publish",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUBSUB CHANNELS",
+        "valkey-io": "/commands/pubsub-channels",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUBSUB NUMPAT",
+        "valkey-io": "/commands/pubsub-numpat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUBSUB NUMSUB",
+        "valkey-io": "/commands/pubsub-numsub",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUBSUB SHARDCHANNELS",
+        "valkey-io": "/commands/pubsub-shardchannels",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUBSUB SHARDNUMSUB",
+        "valkey-io": "/commands/pubsub-shardnumsub",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SPUBLISH",
+        "valkey-io": "/commands/spublish",
+        "python": "supported",
+        "node": "supported",
+        "java": "not_started",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SUBSCRIBE",
+        "valkey-io": "/commands/subscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SSUBSCRIBE",
+        "valkey-io": "/commands/ssubscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SUNSUBSCRIBE",
+        "valkey-io": "/commands/sunsubscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PSUBSCRIBE",
+        "valkey-io": "/commands/psubscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PUNSUBSCRIBE",
+        "valkey-io": "/commands/punsubscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "UNSUBSCRIBE",
+        "valkey-io": "/commands/unsubscribe",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Geo Commands",
+    "commands": [
+      {
+        "command": "GEOADD",
+        "valkey-io": "/commands/geoadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GEODIST",
+        "valkey-io": "/commands/geodist",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GEOHASH",
+        "valkey-io": "/commands/geohash",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GEOPOS",
+        "valkey-io": "/commands/geopos",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GEOSEARCH",
+        "valkey-io": "/commands/geosearch",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GEOSEARCHSTORE",
+        "valkey-io": "/commands/geosearchstore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Bitmap Commands",
+    "commands": [
+      {
+        "command": "BITCOUNT",
+        "valkey-io": "/commands/bitcount",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "BITFIELD",
+        "valkey-io": "/commands/bitfield",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "BITFIELD_RO",
+        "valkey-io": "/commands/bitfield_ro",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "BITOP",
+        "valkey-io": "/commands/bitop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "BITPOS",
+        "valkey-io": "/commands/bitpos",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "GETBIT",
+        "valkey-io": "/commands/getbit",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SETBIT",
+        "valkey-io": "/commands/setbit",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Scripting & Functions",
+    "commands": [
+      {
+        "command": "EVAL",
+        "valkey-io": "/commands/eval",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "EVALSHA",
+        "valkey-io": "/commands/evalsha",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FCALL",
+        "valkey-io": "/commands/fcall",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FCALL_RO",
+        "valkey-io": "/commands/fcall_ro",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION DELETE",
+        "valkey-io": "/commands/function-delete",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION DUMP",
+        "valkey-io": "/commands/function-dump",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION FLUSH",
+        "valkey-io": "/commands/function-flush",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION KILL",
+        "valkey-io": "/commands/function-kill",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION LIST",
+        "valkey-io": "/commands/function-list",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION LOAD",
+        "valkey-io": "/commands/function-load",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION RESTORE",
+        "valkey-io": "/commands/function-restore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FUNCTION STATS",
+        "valkey-io": "/commands/function-stats",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SCRIPT EXISTS",
+        "valkey-io": "/commands/script-exists",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SCRIPT FLUSH",
+        "valkey-io": "/commands/script-flush",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SCRIPT KILL",
+        "valkey-io": "/commands/script-kill",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Generic Commands",
+    "commands": [
+      {
+        "command": "COPY",
+        "valkey-io": "/commands/copy",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "DEL",
+        "valkey-io": "/commands/del",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "DUMP",
+        "valkey-io": "/commands/dump",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "EXISTS",
+        "valkey-io": "/commands/exists",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "EXPIRE",
+        "valkey-io": "/commands/expire",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "EXPIREAT",
+        "valkey-io": "/commands/expireat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "EXPIRETIME",
+        "valkey-io": "/commands/expiretime",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "MOVE",
+        "valkey-io": "/commands/move",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "OBJECT ENCODING",
+        "valkey-io": "/commands/object-encoding",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "OBJECT FREQ",
+        "valkey-io": "/commands/object-freq",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "OBJECT IDLETIME",
+        "valkey-io": "/commands/object-idletime",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "OBJECT REFCOUNT",
+        "valkey-io": "/commands/object-refcount",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PERSIST",
+        "valkey-io": "/commands/persist",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "PEXPIRE",
+        "valkey-io": "/commands/pexpire",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PEXPIREAT",
+        "valkey-io": "/commands/pexpireat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PEXPIRETIME",
+        "valkey-io": "/commands/pexpiretime",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "PTTL",
+        "valkey-io": "/commands/pttl",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "RANDOMKEY",
+        "valkey-io": "/commands/randomkey",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "RENAME",
+        "valkey-io": "/commands/rename",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "RENAMENX",
+        "valkey-io": "/commands/renamenx",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "RESTORE",
+        "valkey-io": "/commands/restore",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SCAN",
+        "valkey-io": "/commands/scan",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SORT",
+        "valkey-io": "/commands/sort",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "SORT_RO",
+        "valkey-io": "/commands/sort_ro",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "TOUCH",
+        "valkey-io": "/commands/touch",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "TTL",
+        "valkey-io": "/commands/ttl",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "TYPE",
+        "valkey-io": "/commands/type",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "UNLINK",
+        "valkey-io": "/commands/unlink",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "WAIT",
+        "valkey-io": "/commands/wait",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "WAITAOF",
+        "valkey-io": "/commands/waitaof",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "KEYS",
+        "valkey-io": "/commands/keys",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  },
+  {
+    "group": "Server Commands",
+    "commands": [
+      {
+        "command": "CONFIG GET",
+        "valkey-io": "/commands/config-get",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "CONFIG RESETSTAT",
+        "valkey-io": "/commands/config-resetstat",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "CONFIG REWRITE",
+        "valkey-io": "/commands/config-rewrite",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "CONFIG SET",
+        "valkey-io": "/commands/config-set",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "CLIENT GETNAME",
+        "valkey-io": "/commands/client-getname",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "CLIENT ID",
+        "valkey-io": "/commands/client-id",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "DBSIZE",
+        "valkey-io": "/commands/dbsize",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "ECHO",
+        "valkey-io": "/commands/echo",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "FLUSHALL",
+        "valkey-io": "/commands/flushall",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FLUSHDB",
+        "valkey-io": "/commands/flushdb",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "INFO",
+        "valkey-io": "/commands/info",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "LASTSAVE",
+        "valkey-io": "/commands/lastsave",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "LOLWUT",
+        "valkey-io": "/commands/lolwut",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "PING",
+        "valkey-io": "/commands/ping",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "SELECT",
+        "valkey-io": "/commands/select",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "supported",
+        "php": "supported"
+      },
+      {
+        "command": "TIME",
+        "valkey-io": "/commands/time",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "BGREWRITEAOF",
+        "valkey-io": "/commands/bgrewriteaof",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "BGSAVE",
+        "valkey-io": "/commands/bgsave",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SAVE",
+        "valkey-io": "/commands/save",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ROLE",
+        "valkey-io": "/commands/role",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "FAILOVER",
+        "valkey-io": "/commands/failover",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SWAPDB",
+        "valkey-io": "/commands/swapdb",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SLOWLOG GET",
+        "valkey-io": "/commands/slowlog-get",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SLOWLOG LEN",
+        "valkey-io": "/commands/slowlog-len",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "SLOWLOG RESET",
+        "valkey-io": "/commands/slowlog-reset",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "MEMORY USAGE",
+        "valkey-io": "/commands/memory-usage",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "MEMORY DOCTOR",
+        "valkey-io": "/commands/memory-doctor",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "MEMORY PURGE",
+        "valkey-io": "/commands/memory-purge",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "MEMORY STATS",
+        "valkey-io": "/commands/memory-stats",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  },
+  {
+    "group": "Transaction Commands",
+    "commands": [
+      {
+        "command": "EXEC",
+        "valkey-io": "/commands/exec",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "MULTI",
+        "valkey-io": "/commands/multi",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "WATCH",
+        "valkey-io": "/commands/watch",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "UNWATCH",
+        "valkey-io": "/commands/unwatch",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "JSON Module",
+    "commands": [
+      {
+        "command": "JSON.ARRAPPEND",
+        "valkey-io": "/commands/json.arrappend",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.ARRINDEX",
+        "valkey-io": "/commands/json.arrindex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.ARRINSERT",
+        "valkey-io": "/commands/json.arrinsert",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.ARRLEN",
+        "valkey-io": "/commands/json.arrlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.ARRPOP",
+        "valkey-io": "/commands/json.arrpop",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.ARRTRIM",
+        "valkey-io": "/commands/json.arrtrim",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.CLEAR",
+        "valkey-io": "/commands/json.clear",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.DEBUG",
+        "valkey-io": "/commands/json.debug",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.DEL",
+        "valkey-io": "/commands/json.del",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.FORGET",
+        "valkey-io": "/commands/json.forget",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.GET",
+        "valkey-io": "/commands/json.get",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.MGET",
+        "valkey-io": "/commands/json.mget",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.NUMINCRBY",
+        "valkey-io": "/commands/json.numincrby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.NUMMULTBY",
+        "valkey-io": "/commands/json.nummultby",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.OBJKEYS",
+        "valkey-io": "/commands/json.objkeys",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.OBJLEN",
+        "valkey-io": "/commands/json.objlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.RESP",
+        "valkey-io": "/commands/json.resp",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.SET",
+        "valkey-io": "/commands/json.set",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.STRAPPEND",
+        "valkey-io": "/commands/json.strappend",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.STRLEN",
+        "valkey-io": "/commands/json.strlen",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.TOGGLE",
+        "valkey-io": "/commands/json.toggle",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "JSON.TYPE",
+        "valkey-io": "/commands/json.type",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Vector Search Module",
+    "commands": [
+      {
+        "command": "FT.AGGREGATE",
+        "valkey-io": "/commands/ft.aggregate",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.ALIASADD",
+        "valkey-io": "/commands/ft.aliasadd",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.ALIASDEL",
+        "valkey-io": "/commands/ft.aliasdel",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.ALIASUPDATE",
+        "valkey-io": "/commands/ft.aliasupdate",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.CREATE",
+        "valkey-io": "/commands/ft.create",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.DROPINDEX",
+        "valkey-io": "/commands/ft.dropindex",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.EXPLAIN",
+        "valkey-io": "/commands/ft.explain",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "FT.EXPLAINCLI",
+        "valkey-io": "/commands/ft.explaincli",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "FT.INFO",
+        "valkey-io": "/commands/ft.info",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT.PROFILE",
+        "valkey-io": "/commands/ft.profile",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "FT.SEARCH",
+        "valkey-io": "/commands/ft.search",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "supported"
+      },
+      {
+        "command": "FT._ALIASLIST",
+        "valkey-io": "/commands/ft._aliaslist",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "wont_do",
+        "csharp": "wont_do",
+        "php": "supported"
+      },
+      {
+        "command": "FT._LIST",
+        "valkey-io": "/commands/ft._list",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "wont_do",
+        "csharp": "wont_do",
+        "php": "supported"
+      }
+    ]
+  },
+  {
+    "group": "Connection Management",
+    "commands": [
+      {
+        "command": "CLIENT CACHING",
+        "valkey-io": "/commands/client-caching",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT INFO",
+        "valkey-io": "/commands/client-info",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT KILL",
+        "valkey-io": "/commands/client-kill",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT LIST",
+        "valkey-io": "/commands/client-list",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT NO-EVICT",
+        "valkey-io": "/commands/client-no-evict",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT NO-TOUCH",
+        "valkey-io": "/commands/client-no-touch",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT PAUSE",
+        "valkey-io": "/commands/client-pause",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT SETINFO",
+        "valkey-io": "/commands/client-setinfo",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT SETNAME",
+        "valkey-io": "/commands/client-setname",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT UNBLOCK",
+        "valkey-io": "/commands/client-unblock",
+        "python": "not_started",
+        "node": "supported",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLIENT UNPAUSE",
+        "valkey-io": "/commands/client-unpause",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "HELLO",
+        "valkey-io": "/commands/hello",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "not_started",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "RESET",
+        "valkey-io": "/commands/reset",
+        "python": "supported",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  },
+  {
+    "group": "Cluster Commands",
+    "commands": [
+      {
+        "command": "CLUSTER ADDSLOTS",
+        "valkey-io": "/commands/cluster-addslots",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER ADDSLOTSRANGE",
+        "valkey-io": "/commands/cluster-addslotsrange",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER BUMPEPOCH",
+        "valkey-io": "/commands/cluster-bumpepoch",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER COUNT-FAILURE-REPORTS",
+        "valkey-io": "/commands/cluster-count-failure-reports",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER COUNTKEYSINSLOT",
+        "valkey-io": "/commands/cluster-countkeysinslot",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER DELSLOTS",
+        "valkey-io": "/commands/cluster-delslots",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER DELSLOTSRANGE",
+        "valkey-io": "/commands/cluster-delslotsrange",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER FAILOVER",
+        "valkey-io": "/commands/cluster-failover",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER FLUSHSLOTS",
+        "valkey-io": "/commands/cluster-flushslots",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER FORGET",
+        "valkey-io": "/commands/cluster-forget",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER GETKEYSINSLOT",
+        "valkey-io": "/commands/cluster-getkeysinslot",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER INFO",
+        "valkey-io": "/commands/cluster-info",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER KEYSLOT",
+        "valkey-io": "/commands/cluster-keyslot",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER LINKS",
+        "valkey-io": "/commands/cluster-links",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER MEET",
+        "valkey-io": "/commands/cluster-meet",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER MYID",
+        "valkey-io": "/commands/cluster-myid",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER MYSHARDID",
+        "valkey-io": "/commands/cluster-myshardid",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER NODES",
+        "valkey-io": "/commands/cluster-nodes",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER REPLICAS",
+        "valkey-io": "/commands/cluster-replicas",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER REPLICATE",
+        "valkey-io": "/commands/cluster-replicate",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER RESET",
+        "valkey-io": "/commands/cluster-reset",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER SAVECONFIG",
+        "valkey-io": "/commands/cluster-saveconfig",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER SET-CONFIG-EPOCH",
+        "valkey-io": "/commands/cluster-set-config-epoch",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER SETSLOT",
+        "valkey-io": "/commands/cluster-setslot",
+        "python": "not_started",
+        "node": "not_started",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER SHARDS",
+        "valkey-io": "/commands/cluster-shards",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "CLUSTER SLOTS",
+        "valkey-io": "/commands/cluster-slots",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "not_started",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  },
+  {
+    "group": "ACL Commands",
+    "commands": [
+      {
+        "command": "ACL CAT",
+        "valkey-io": "/commands/acl-cat",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL DELUSER",
+        "valkey-io": "/commands/acl-deluser",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL DRYRUN",
+        "valkey-io": "/commands/acl-dryrun",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL GENPASS",
+        "valkey-io": "/commands/acl-genpass",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL GETUSER",
+        "valkey-io": "/commands/acl-getuser",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL LIST",
+        "valkey-io": "/commands/acl-list",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL LOAD",
+        "valkey-io": "/commands/acl-load",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL LOG",
+        "valkey-io": "/commands/acl-log",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL SAVE",
+        "valkey-io": "/commands/acl-save",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL SETUSER",
+        "valkey-io": "/commands/acl-setuser",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL USERS",
+        "valkey-io": "/commands/acl-users",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      },
+      {
+        "command": "ACL WHOAMI",
+        "valkey-io": "/commands/acl-whoami",
+        "python": "not_started",
+        "node": "supported",
+        "java": "supported",
+        "go": "supported",
+        "csharp": "not_started",
+        "php": "not_started"
+      }
+    ]
+  }
+]
