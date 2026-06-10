@@ -19,20 +19,24 @@ const languageLabels: Record<string, string> = {
 
 const statusIcons: Record<string, string> = {
     supported: "✅",
-    not_started: "❌",
-    wont_do: "🚫",
+    not_supported: "❌",
+    partial: "⚠️",
 };
 
 function getStatus(cmd: any, lang: string): string {
-    return cmd[lang] || "not_started";
+    return cmd[lang] || "not_supported";
+}
+
+function getHref(cmd: any, lang: string): string | null {
+    return cmd[`${lang}-href`] || null;
 }
 ---
 
 <div class="command-matrix">
     <div class="legend">
         <span class="legend-item">✅ Supported</span>
-        <span class="legend-item">❌ Not started</span>
-        <span class="legend-item">🚫 Won't do</span>
+        <span class="legend-item">❌ Not Supported</span>
+        <span class="legend-item">⚠️ Partially Supported</span>
     </div>
 
     <div class="command-search">
@@ -81,11 +85,11 @@ function getStatus(cmd: any, lang: string): string {
                                     </td>
                                     {languages.map((lang) => {
                                         const status = getStatus(cmd, lang);
+                                        const href = getHref(cmd, lang);
+                                        const icon = statusIcons[status] || "❌";
                                         return (
-                                            <td
-                                                class={`status-cell status-${status}`}
-                                            >
-                                                {statusIcons[status] || "❌"}
+                                            <td class={`status-cell status-${status}`}>
+                                                {href ? <a href={href}>{icon}</a> : icon}
                                             </td>
                                         );
                                     })}
@@ -213,6 +217,14 @@ function getStatus(cmd: any, lang: string): string {
 
     .status-cell {
         text-align: center;
+    }
+
+    .status-cell a {
+        text-decoration: none;
+    }
+
+    .status-cell a:hover {
+        text-decoration: underline;
     }
 
     .command-group td:first-child a {
