@@ -21,6 +21,7 @@ const statusIcons: Record<string, string> = {
     supported: "✅",
     not_supported: "❌",
     partial: "⚠️",
+    todo: "📋",
 };
 
 function getStatus(cmd: any, lang: string): string {
@@ -37,6 +38,7 @@ function getHref(cmd: any, lang: string): string | null {
         <span class="legend-item">✅ Supported</span>
         <span class="legend-item">❌ Not Supported</span>
         <span class="legend-item">⚠️ Partially Supported</span>
+        <span class="legend-item">📋 To Be Supported</span>
     </div>
 
     <div class="command-search">

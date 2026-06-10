@@ -2,7 +2,7 @@
   {
     "group": "String Commands",
     "commands": [
-      { "command": "APPEND", "valkey-io": "/commands/append", "python": "supported", "node": "supported", "java": "supported", "go": "supported", "csharp": "supported", "php": "supported" },
+      { "command": "APPEND", "valkey-io": "/commands/append", "python": "supported", "node": "supported", "java": "partial", "go": "supported", "csharp": "supported", "php": "supported" },
       { "command": "DECR", "valkey-io": "/commands/decr", "python": "supported", "node": "supported", "java": "supported", "go": "supported", "csharp": "supported", "php": "supported" },
       { "command": "DECRBY", "valkey-io": "/commands/decrby", "python": "supported", "node": "supported", "java": "supported", "go": "supported", "csharp": "supported", "php": "supported" },
       { "command": "GET", "valkey-io": "/commands/get", "python": "supported", "node": "supported", "java": "supported", "go": "supported", "csharp": "supported", "php": "supported" },
