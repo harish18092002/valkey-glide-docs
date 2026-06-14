@@ -314,3 +314,29 @@ GLIDE clients uses configuration `objects` to configure connections to Valkey. T
 between clients while staying within the idiomatic norms of each specific programming language.
 
 Refer to our [Connection Options](/reference/connection-options) page for more on the available options for each client.
+
+## Address Resolver (Python)
+
+The `address_resolver` parameter allows you to intercept and transform server addresses before the client connects. This callback is invoked for each configured address during connection establishment and cluster topology refreshes.
+
+Use cases:
+- Custom DNS resolution for service discovery
+- Address translation for proxy setups
+- Dynamic endpoint resolution for cloud environments
+
+```python
+from typing import Tuple
+from glide import GlideClientConfiguration, NodeAddress
+
+def my_resolver(host: str, port: int) -> Tuple[str, int]:
+    """Resolve service names to actual endpoints."""
+    resolved_host = my_dns_lookup(host)
+    return (resolved_host, port)
+
+config = GlideClientConfiguration(
+    addresses=[NodeAddress("my-service", 6379)],
+    address_resolver=my_resolver,
+)
+```
+
+The resolver must be thread-safe and should avoid blocking operations. If the resolver raises an exception, the original address is used as a fallback.

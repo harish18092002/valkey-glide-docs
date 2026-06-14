@@ -106,3 +106,21 @@ The following are the configuration references for each Glide clients:
     ```
   </TabItem>
 </Tabs>
+
+## Environment Variables
+
+### `GLIDE_TOKIO_WORKER_THREADS`
+
+Controls the number of Tokio worker threads used by the async runtime in the Rust core. This applies to Python, Node.js, and other FFI-based clients.
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| `GLIDE_TOKIO_WORKER_THREADS` | `1` | Number of Tokio async runtime worker threads |
+
+Increasing the thread count can improve throughput for workloads with many concurrent large responses.
+
+```bash
+# Set 4 worker threads for high-concurrency workloads
+export GLIDE_TOKIO_WORKER_THREADS=4
+python my_app.py
+```
